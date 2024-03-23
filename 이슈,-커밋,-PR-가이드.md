@@ -64,7 +64,7 @@
 
 ---
 **[Reviewer]**
-1. 리뷰할 때는 코드가 [C# 코드 스타일 가이드]()에 따라 맞게 작성되었는지 확인한다. 
+1. 리뷰할 때는 코드가 [C# 코드 스타일 가이드](https://github.com/dtd1232/2024-1-Sirius-Project/wiki/C%23-%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98)에 따라 맞게 작성되었는지 확인한다. 
 2. 해당 코드에서 빠진 경우의 수는 없는지, 더 나은 방법은 없었는지 제안한다.
 
 ※ 구글의 코드 리뷰 가이드: https://madplay.github.io/post/google-code-review-guide
