@@ -2,9 +2,7 @@
 ### Issue 템플릿
 |[FEAT/FIX/DOCS/DESIGN/REFACTOR/CHORE] 이슈 제목|
 |:---:|
-|
-<img src="https://github.com/dtd1232/2024-1-Sirius-Project/assets/82193120/127331fb-aea2-4713-ac5e-16a1edbfdf83" width="800">
-|
+|<img src="https://github.com/dtd1232/2024-1-Sirius-Project/assets/82193120/127331fb-aea2-4713-ac5e-16a1edbfdf83" width="800">|
 
 ### 좋은 Issue 의 조건
 1. 비개발파트인 PM이나 디자이너가 보아도 개발자가 지금, 어디서, 무엇을 하는지 알 수 있도록 ID를 함께 넣는다.
@@ -35,9 +33,9 @@
 
 ## Pull Request 가이드
 ### PR 템플릿
-|[FEAT/FIX/DOCS/DESIGN/REFACTOR/CHORE] 이슈 제목|
+|[FEAT/FIX/DOCS/DESIGN/REFACTOR/CHORE] PR 제목|
 |:---:|
-||
+|<img src="https://github.com/dtd1232/2024-1-Sirius-Project/assets/82193120/d0f8dcdd-6218-496f-be62-7d0a810cdaf7" width="800">|
 
 
 
